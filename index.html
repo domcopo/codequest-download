@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CodeQuest: United States — play with friends</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff7f1,#16121d);--ink:light-dark(#1d1726,#f6eee8);--soft:light-dark(#5a4f63,#bfb3c4);--accent:light-dark(#d63d12,#ff6a3a);--panel:light-dark(#fff,#211b2b);--line:light-dark(#ead9cd,#3a3046);--wait:light-dark(#8a5a00,#ffc566)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,sans-serif}
+main{max-width:920px;margin:0 auto;padding:clamp(20px,5vw,56px) 18px 64px}
+h1{font:800 clamp(38px,7vw,64px)/1.02 Impact,"Arial Narrow",sans-serif;letter-spacing:-.01em;margin:0}
+h2{font:800 30px/1.1 Impact,"Arial Narrow",sans-serif;margin:44px 0 6px}
+p{margin:.5em 0 0}
+.lead{font-size:20px;color:var(--soft);max-width:60ch}
+video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:14px;margin-top:24px}
+.dl{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:22px}
+.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:800;font-size:20px;padding:16px 28px;border-radius:12px;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+.small{font-size:15px;color:var(--soft)}
+ol{padding-left:1.3em;margin:10px 0 0}
+li{margin:.45em 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-top:14px}
+.warn{border-left:5px solid var(--wait)}
+kbd{font:700 14px/1 system-ui,sans-serif;border:1px solid var(--line);border-bottom-width:3px;border-radius:6px;padding:3px 7px;background:var(--panel);white-space:nowrap}
+code{font:14px/1.4 ui-monospace,Menlo,monospace;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;display:block;overflow-x:auto;margin-top:8px}
+footer{margin-top:48px;font-size:14px;color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+  <h1>CodeQuest: United States</h1>
+  <p class="lead">An open-world game set in a real-map Youngstown, Ohio. Download it, hop in, and drive around the city together.</p>
+
+  <video controls preload="metadata" poster="poster.jpg" playsinline>
+    <source src="trailer.mp4" type="video/mp4">
+  </video>
+
+  <div class="dl">
+    <a class="btn" href="https://github.com/domcopo/codequest-download/releases/latest/download/CodeQuest-mac.zip">Download for Mac (341 MB)</a>
+    <span class="small">Needs a Mac with an Apple chip (M1 or newer), macOS 12 or later.<br>Not for Intel Macs or Windows yet.</span>
+  </div>
+
+  <h2>Opening it the first time</h2>
+  <div class="card">
+    <ol>
+      <li>Double-click the downloaded zip to unzip it, then drag <b>CodeQuest</b> into your Applications folder.</li>
+      <li>Double-click it. macOS will say it can't check the app, because it's a homemade game that isn't registered with Apple. Click <b>Done</b> (or Cancel).</li>
+      <li>Open <b>System Settings → Privacy &amp; Security</b>, scroll down, and click <b>Open Anyway</b> next to CodeQuest. Confirm with your password or Touch ID.</li>
+      <li>From now on it opens normally.</li>
+    </ol>
+    <p class="small">On older macOS you can instead right-click the app and choose <b>Open</b>.</p>
+  </div>
+
+  <h2>Playing together</h2>
+  <div class="card">
+    <ol>
+      <li>Everyone downloads the <b>same copy</b> from this page. The version is shown top right on the main menu, and it has to match for everyone.</li>
+      <li>One person hosts: main menu → <b>PLAY WITH FRIENDS</b> → <b>HOST ONLINE</b>. A short join code appears; press <b>COPY CODE</b> and text it to everyone.</li>
+      <li>Everyone else: <b>PLAY WITH FRIENDS</b> → type the code into the join box → <b>JOIN</b>. Works from anywhere with internet, no router settings, no sign-up. Up to 4 players.</li>
+      <li>Same house? <b>HOST ON THIS WI-FI ONLY</b> also works: friends type the address the host's screen shows.</li>
+    </ol>
+  </div>
+  <div class="card warn">
+    <p><b>What's shared so far:</b> you see each other walking, driving and flying around the city. Missions, fights and cars aren't shared between players yet.</p>
+  </div>
+
+  <h2>Something broke?</h2>
+  <p>Press <kbd>\</kbd> (backslash) in the game. It saves a bug report zip on your Desktop; send it to whoever gave you this link. Nothing is uploaded by itself.</p>
+
+  <footer>
+    <p>Map data © OpenStreetMap contributors (ODbL). Elevation and tree data: U.S. Geological Survey 3DEP lidar. Textures and props: Poly Haven (CC0).</p>
+    <p>Early test build, shared privately with friends. Please don't repost the link.</p>
+  </footer>
+</main>
+</body>
+</html>
